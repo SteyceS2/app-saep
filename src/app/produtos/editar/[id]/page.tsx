@@ -2,7 +2,7 @@
 
 'use client'
 
-import NavBar from '@/app/components/navbar';
+import NavBar from '@/app/components/Navbar';
 import FormularioProduto from '../../../components/FormularioProduto';
 import { withAuth } from '@/app/components/withAuth';
 

@@ -1,8 +1,6 @@
-// /produtos/page.tsx
-
 'use client';
 
-import NavBar from '../components/navbar';
+import NavBar from "../components/Navbar";
 import { withAuth } from '../components/withAuth';
 import { useProdutos } from '../hooks/useProdutos';
 

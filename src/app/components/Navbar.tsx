@@ -1,5 +1,8 @@
 'use client';
+<<<<<<< HEAD
 
+=======
+>>>>>>> 5794c14e48c5332511907b616b7d569dc19f5bd4
 import { useRouter } from 'next/navigation';
 
 export default function NavBar({ texto }: { texto: string }) {
@@ -28,4 +31,8 @@ export default function NavBar({ texto }: { texto: string }) {
       </div>
     </nav>
   );
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 5794c14e48c5332511907b616b7d569dc19f5bd4
